@@ -112,7 +112,7 @@ federated-ids-flower/
 ## Getting started
 
 ```bash
-git clone https://github.com/fralo/federated-ids-flower.git
+git clone https://github.com/fraalo/federated-ids-flower.git
 cd federated-ids-flower
 pip install -e .
 ```
